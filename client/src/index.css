@@ -43,9 +43,13 @@
   --chart-3: 195 82% 31%;
   --chart-4: 186 77% 33%;
   --chart-5: 174 72% 35%;
-  --font-sans: Open Sans, sans-serif;
+  --font-sans: Inter, sans-serif;
   --font-serif: Georgia, serif;
-  --font-mono: Menlo, monospace;
+  --font-mono: "JetBrains Mono", monospace;
+  --positive: 142 71% 45%;
+  --positive-foreground: 142 71% 97%;
+  --negative: 0 84% 60%;
+  --negative-foreground: 0 84% 97%;
   --radius: .5rem;
   --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
   --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
